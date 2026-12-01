@@ -1,0 +1,7 @@
+motion,channel,fy27_cr,low_cr,high_cr,confidence,owner,basis
+Existing clients: CRQ gap to SKU (Part C),Existing client base,17.32,10.39,22.51,Medium,"Pod managers (execution), Founder's Office (list + weekly review)","Top 300 scored accounts x P(opportunity) x P(win, back-tested) x deal size x P(close by Mar); 25% removed as already in run-rate"
+LinkedIn: 15-minute response SLA on High/Medium intent leads + junk filter,LinkedIn,2.81,1.4,3.65,Medium,SDR team lead,"294 High/Medium leads a month; conversion at <15 min vs today; LinkedIn win rate 32%, median deal 6.1 L"
+"Enterprise deal desk: weekly review of Procurement/Negotiation, exec sponsor, multi-threading",Pipeline (all channels),3.31,1.32,5.3,Low-Medium,Enterprise pod managers + CEO as exec sponsor,INR 66 Cr in Enterprise Procurement/Negotiation converts at 22% in 5 months; +5pp lift
+"Outbound calling: stop Manufacturing and GCC/US lists, redeploy callers to BFSI CISO and SaaS compliance",Outbound calling,6.4,3.2,9.61,Medium,SDR team lead + Mid-Market pod manager,BFSI/SaaS lists return 27x spend vs 3.1x; same caller cost moved
+Referral ask built into every CRQ review (+15% referral volume),Existing client base,1.76,0.0,3.52,Low,Account managers,Referral books 2.3 Cr/month today at 40% win rate
+Total plan uplift,,31.6,16.32,44.58,,,

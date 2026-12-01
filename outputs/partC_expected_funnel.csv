@@ -1,0 +1,7 @@
+stage,expected,basis
+Accounts in wave (top-ranked),300.0,
+Accounts reached (3 calls + LinkedIn),253.5,"call connect 38%, LinkedIn reply 35%"
+CRQ review meetings held,138.8,assume 80% of meetings turn into a scoped opportunity
+Qualified opportunities created,111.0,P(opportunity) averages 37% in the list
+Deals won by 31 Mar,46.7,back-tested P(win) 48%
+"Bookings by 31 Mar, gross (INR Cr)",23.1,average deal 26.5 L

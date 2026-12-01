@@ -1,0 +1,15 @@
+,value
+booked_ytd_cr,172.881
+landing_low_cr,293.371
+landing_base_cr,311.67
+landing_high_cr,333.427
+from_pipeline_cr,87.787
+from_new_deals_cr,51.002
+open_pipeline_clean_cr,394.541
+crm_weighted_pipeline_cr,168.967
+pipeline_conv_base,0.215
+pipeline_conv_low,0.197
+pipeline_conv_high,0.25
+new_deals_5m_base_cr,51.002
+target_cr,398.0
+gap_base_cr,86.33

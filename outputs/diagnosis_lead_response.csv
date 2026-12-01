@@ -1,0 +1,16 @@
+intent,response_band,leads,converted
+High,<15 min,299,0.92
+High,15-60 min,679,0.875
+High,1-4 h,711,0.765
+High,4-24 h,279,0.613
+High,>24 h,23,0.217
+Low,<15 min,81,0.235
+Low,15-60 min,366,0.082
+Low,1-4 h,523,0.076
+Low,4-24 h,450,0.016
+Low,>24 h,63,0.016
+Medium,<15 min,221,0.661
+Medium,15-60 min,650,0.477
+Medium,1-4 h,934,0.334
+Medium,4-24 h,549,0.193
+Medium,>24 h,78,0.064

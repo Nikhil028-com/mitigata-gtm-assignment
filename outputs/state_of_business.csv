@@ -1,0 +1,20 @@
+,Company,Enterprise Pod,International Pod,Mid-Market Pod,Partnerships Pod,SMB Pod
+Bookings YTD - Finance ledger (Cr),173.073,80.068,12.999,38.207,33.338,8.46
+Bookings YTD - CRM raw report (Cr),163.358,73.656,12.872,36.353,31.632,8.845
+YTD target (Cr),204.307,117.553,16.427,33.62,27.98,8.727
+Attainment vs YTD target,0.847,0.681,0.791,1.136,1.191,0.969
+Won deals YTD,1472.0,268.0,125.0,435.0,323.0,321.0
+Open pipeline - CRM report (Cr),441.606,190.252,69.188,48.227,60.127,73.811
+Open pipeline - clean (Cr),394.541,212.22,57.589,54.499,52.582,17.651
+Open deals - clean,2625.0,652.0,345.0,605.0,385.0,638.0
+Win rate by count - clean (won / won+lost+cold),0.32,0.321,0.224,0.349,0.414,0.272
+Win rate by value - clean,0.307,0.299,0.196,0.341,0.387,0.259
+"Win rate - CRM raw (won / won+lost, ignores Cold)",0.389,0.389,0.296,0.418,0.479,0.339
+"Median sales cycle, days - clean",65.0,118.5,75.0,70.0,65.0,45.0
+"Average sales cycle, days - CRM raw",71.998,108.366,76.789,64.427,77.929,44.619
+Average won deal (Lakh),11.785,29.876,10.516,8.794,10.358,2.631
+Invoiced YTD ex-tax (Cr),166.362,77.582,12.592,35.838,32.407,7.943
+Collected (Cr),102.538,44.857,6.976,25.674,18.771,6.26
+Collection rate (paid / invoiced),0.616,0.578,0.554,0.716,0.579,0.788
+Overdue at snapshot (Cr),23.737,13.668,1.85,2.442,5.565,0.212
+Median days to pay,46.0,77.0,45.0,49.0,45.0,35.0

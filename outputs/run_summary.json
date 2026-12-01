@@ -1,0 +1,33 @@
+{
+  "snapshot_date": "2026-10-31",
+  "bookings_ytd_finance_cr": 173.07,
+  "bookings_ytd_crm_raw_cr": 163.36,
+  "bookings_ytd_clean_crm_cr": 172.88,
+  "open_pipeline_crm_report_cr": 441.61,
+  "open_pipeline_clean_cr": 394.54,
+  "forecast_low_cr": 293.4,
+  "forecast_base_cr": 311.7,
+  "forecast_high_cr": 333.4,
+  "target_cr": 398,
+  "gap_base_cr": 86.3,
+  "plan_uplift_cr": 31.6,
+  "commit_recommendation_cr": 328.0,
+  "stretch_recommendation_cr": 343.0,
+  "partC_top300_expected_net_cr": 17.32,
+  "llm_mode": "off (template mode)",
+  "llm_cost_estimate": {
+    "model": "claude-haiku-5-5",
+    "outreach_items": 20,
+    "notes": 134,
+    "input_tokens": 76900,
+    "output_tokens": 22040,
+    "usd": 0.187,
+    "inr": 15.7
+  },
+  "llm_usage_this_run": {
+    "calls": 0,
+    "in_tokens": 0,
+    "out_tokens": 0
+  },
+  "runtime_seconds": 35.0
+}

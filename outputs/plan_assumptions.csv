@@ -1,0 +1,5 @@
+assumption,value,why
+Existing-client accounts worked Nov-Jan,300.0,capacity: ~2.5 accounts per active AE
+Overlap with run-rate,0.25,existing-client deals already happen at ~3.8 Cr/month
+Leads arriving in time to close by Mar,0.6,LinkedIn median cycle 75 days
+Deal-desk lift on Enterprise late stage,0.05,deals with 4+ contacts win 44% vs 24% single-threaded

@@ -1,0 +1,12 @@
+step,inr,cr
+"CRM report: Closed Won, FY27 YTD (raw)",1633578760.65,163.36
+"Amount: missing amount, filled from line items",56229385.99000001,5.62
+"Amount: placeholder / lakh-unit amount (e.g. 1, 100, 3.85)",39254610.199999996,3.93
+Amount: amount includes 18% GST,-23563802.849999998,-2.36
+Won deals with text close dates (dropped by the date filter),17324625.3,1.73
+Close date edited after the win (booked in another month),5985000.0,0.6
+Test / sandbox deals removed,-100.0,-0.0
+Amount: no line items and no usable amount,-13.4,-0.0
+Clean CRM bookings (this pipeline),1728808465.89,172.88
+Residual vs Finance ledger (pod/rounding),1919174.109999895,0.19
+Finance ledger: the number we stand behind,1730727640.0,173.07

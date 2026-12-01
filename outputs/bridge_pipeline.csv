@@ -1,0 +1,13 @@
+step,inr,cr
+CRM pipeline report at snapshot,4416055764.0,441.61
+Duplicate deals (re-created Leads),-147548720.0,-14.75
+Amount: amount disagrees with line items (round placeholder),-148206241.05,-14.82
+Amount: amount has two extra zeros (x100),-648450001.7,-64.85
+Amount: amount includes 18% GST,-165000.0,-0.02
+"Amount: missing amount, filled from line items",292562995.0799999,29.26
+Amount: no line items and no usable amount,-100.0,-0.0
+"Amount: placeholder / lakh-unit amount (e.g. 1, 100, 3.85)",181164878.71,18.12
+Clean open pipeline,3945413575.0899997,394.54
+of which: close date > 30 days past or blank (slipped),-1636247058.1,-163.62
+of which: aged in stage beyond limit,-261075544.18,-26.11
+"Current, in-date pipeline",2048090972.8099997,204.81

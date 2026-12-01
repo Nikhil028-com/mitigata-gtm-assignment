@@ -1,0 +1,6 @@
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1
+scikit-learn>=1.4
+# optional: only needed when ANTHROPIC_API_KEY is set (LLM polish + messy-note reading)
+anthropic>=0.40

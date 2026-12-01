@@ -1,0 +1,8 @@
+# The dataset is confidential (assignment brief). Never commit it.
+data/raw/*
+!data/raw/.gitkeep
+data/clean/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/

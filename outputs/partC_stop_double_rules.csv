@@ -1,0 +1,5 @@
+checkpoint,metric,stop_if,double_if,action
+Week 4,CRQ reviews held / accounts touched,< 15%,> 35%,Stop: fix message or list before wave 2. Double: add wave 2 early and pull 2 SDRs onto it.
+Week 6,Qualified opps from top-100 accounts,< 20,> 45,Stop below floor; double above ceiling.
+Week 8,Win rate on closed motion deals,< 35%,> 60%,Below floor: tighten scoring weights to propensity; above: extend to accounts 301-600.
+Every week,Motion bookings vs forecast line in Part A,< 70% of plan for 2 weeks,> 120% for 2 weeks,Update the forecast range and the board commit line.

@@ -1,0 +1,21 @@
+signal,value,win_rate,closed_deals
+budget,approved,0.558,920
+budget,constrained,0.098,317
+budget,needs_business_case,0.119,295
+budget,not mentioned,0.235,1048
+budget,not_allocated,0.097,268
+authority,approver_engaged,0.503,1047
+authority,approver_not_met,0.168,1014
+authority,not mentioned,0.294,286
+authority,unknown,0.14,501
+timeline,later,0.134,643
+timeline,not mentioned,0.28,264
+timeline,this_quarter,0.496,1271
+timeline,vague,0.09,670
+objection,data_residency,0.306,255
+objection,effort,0.178,421
+objection,not mentioned,0.413,1270
+objection,price,0.158,701
+objection,pricing_not_discussed,0.313,201
+procurement,not mentioned,0.33,2352
+procurement,slow_procurement,0.151,496

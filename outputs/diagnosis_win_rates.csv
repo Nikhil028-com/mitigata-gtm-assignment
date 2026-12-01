@@ -1,0 +1,59 @@
+value,dimension,closed_deals,won,win_rate,won_cr,median_cycle_days
+Enterprise Pod,pod,835,268,0.321,80.068,118.5
+International Pod,pod,558,125,0.224,12.935,75.0
+Mid-Market Pod,pod,1248,435,0.349,38.079,70.0
+Partnerships Pod,pod,780,323,0.414,33.353,65.0
+SMB Pod,pod,1181,321,0.272,8.446,45.0
+Event,channel,157,58,0.369,10.01,83.5
+Existing Client,channel,466,276,0.592,29.813,31.5
+LinkedIn,channel,1042,333,0.32,40.358,75.0
+Other,channel,109,27,0.248,3.875,70.0
+Outbound Calling,channel,1546,270,0.175,31.125,69.0
+Partner / Referral,channel,1006,404,0.402,43.233,69.0
+Unknown,channel,276,104,0.377,14.468,73.0
+Enterprise,segment,1136,366,0.322,106.792,123.0
+Mid-Market,segment,1646,581,0.353,50.209,71.0
+SMB,segment,1633,470,0.288,11.721,47.0
+Unknown,segment,187,55,0.294,4.158,65.0
+Compliance,pillar,1265,376,0.297,41.463,63.0
+Gordon AI,pillar,348,95,0.273,16.896,62.0
+Insurance,pillar,1354,501,0.37,37.985,66.0
+Security,pillar,1635,500,0.306,76.537,67.0
+New Business,deal_type,4095,1175,0.287,140.489,71.0
+Renewal,deal_type,249,187,0.751,19.7,23.0
+Upsell / Cross-sell,deal_type,258,110,0.426,12.692,68.5
+1,num_contacts,1483,348,0.235,28.353,56.0
+2,num_contacts,1262,384,0.304,35.829,59.0
+3,num_contacts,928,332,0.358,42.033,68.0
+4,num_contacts,569,251,0.441,35.304,70.0
+5,num_contacts,273,114,0.418,19.349,81.0
+6,num_contacts,87,43,0.494,12.014,119.0
+0,discount_pct,1436,470,0.327,57.646,63.0
+5,discount_pct,998,317,0.318,38.769,64.0
+10,discount_pct,1041,354,0.34,43.387,65.0
+15,discount_pct,579,183,0.316,17.622,68.0
+20,discount_pct,350,98,0.28,11.342,72.0
+25,discount_pct,186,44,0.237,3.618,57.5
+30,discount_pct,4,1,0.25,0.062,47.0
+35,discount_pct,8,5,0.625,0.435,76.0
+0,close_date_push_count,1392,762,0.547,65.25,59.0
+1,close_date_push_count,1511,474,0.314,59.823,68.0
+2,close_date_push_count,917,162,0.177,26.663,81.5
+3,close_date_push_count,493,50,0.101,12.994,105.0
+4,close_date_push_count,186,17,0.091,5.778,79.0
+5,close_date_push_count,75,5,0.067,1.87,134.0
+6,close_date_push_count,16,2,0.125,0.503,139.0
+7,close_date_push_count,9,0,0.0,0.0,
+8,close_date_push_count,2,0,0.0,0.0,
+9,close_date_push_count,1,0,0.0,0.0,
+BFSI,industry,978,343,0.351,40.077,63.0
+Education,industry,206,63,0.306,6.037,67.0
+Energy/Utilities,industry,195,63,0.323,7.172,75.0
+Government/PSU,industry,127,48,0.378,6.2,70.0
+Healthcare,industry,497,168,0.338,18.999,68.0
+IT/ITES,industry,871,284,0.326,31.551,63.0
+Logistics,industry,266,85,0.32,12.235,68.0
+Manufacturing,industry,551,130,0.236,15.86,60.0
+Media/Telecom,industry,243,80,0.329,7.257,61.0
+Retail/E-commerce,industry,389,120,0.308,17.301,63.5
+Unknown,industry,279,88,0.315,10.193,77.0

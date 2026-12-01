@@ -1,0 +1,7 @@
+pod,planned_aes,active_aes,left_since_apr,fy27_quota_loaded_cr,fy27_target_cr,reqs_offer_accepted,reqs_interviewing,reqs_open_or_hold,quota_coverage_of_target
+Enterprise Pod,39.0,25.0,5.0,172.5,229.0,3.0,6.0,5.0,0.75
+International Pod,32.0,24.0,0.0,36.4,32.0,2.0,3.0,3.0,1.14
+Mid-Market Pod,40.0,31.0,5.0,55.86,65.5,2.0,4.0,3.0,0.85
+Partnerships Pod,23.0,18.0,0.0,50.38,54.5,1.0,2.0,2.0,0.92
+SMB Pod,33.0,25.0,2.0,15.37,17.0,2.0,3.0,3.0,0.9
+Total,167.0,123.0,12.0,330.5,398.0,10.0,18.0,16.0,0.83

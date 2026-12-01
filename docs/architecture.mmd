@@ -1,0 +1,32 @@
+flowchart LR
+  subgraph IN["Inputs (weekly CRM + finance export)"]
+    X[("Raw .xlsx export<br/>24 tabs")]
+  end
+  subgraph DET["Deterministic code: Python + pandas (no LLM)"]
+    C1["clean.py<br/>dedupe deals + accounts, drop tests,<br/>fix amounts from line items, FX,<br/>parse dates, map 36 source spellings,<br/>stage-history booking date, pod credit"]
+    C2["metrics.py<br/>state of business + CRM-vs-truth bridges"]
+    C3["forecast.py<br/>back-tested stage conversion + run-rate"]
+    S1["signals.py<br/>regex BANT / competitor / need<br/>from call notes (96% of notes)"]
+    G1["score.py<br/>CRQ gap rules -> SKU candidates<br/>exclude owned / open / recently lost"]
+    G2["Score 0-100<br/>Need 30 + Propensity 30 (back-tested)<br/>+ Timing 20 + Value 20"]
+    G3["Rank + owner + persona to call<br/>expected FY27 INR"]
+    O1["outreach.py<br/>FACTS block + template draft<br/>(call script, 4-step LinkedIn, objections)"]
+  end
+  subgraph AI["LLM layer (optional, Claude Haiku-class)"]
+    L1["Read the 4% of notes<br/>regex cannot (Hinglish, shorthand)"]
+    L2["Polish wording of the draft<br/>using FACTS only;<br/>guard rejects any new number"]
+  end
+  subgraph OUT["Outputs (Monday morning)"]
+    T1["Top-50 / Top-300 target lists<br/>(CSV / XLSX -> CRM tasks)"]
+    T2["Outreach assets per account<br/>(MD / CSV)"]
+    T3["Forecast + bridges + weekly scorecard"]
+  end
+  X --> C1 --> C2 --> T3
+  C1 --> C3 --> T3
+  C1 --> S1
+  S1 -- "needs_llm" --> L1 --> S1
+  C1 --> G1 --> G2 --> G3 --> T1
+  S1 --> G2
+  G3 --> O1 --> L2 --> T2
+  O1 -- "no API key: template mode" --> T2
+  T3 -. "weekly review: stop / double rules" .-> G2
